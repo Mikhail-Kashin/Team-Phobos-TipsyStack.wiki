@@ -1,4 +1,4 @@
-![TipsySchema2](https://user-images.githubusercontent.com/73559203/110143069-afe6d980-7d8b-11eb-8283-7bca042dad5b.PNG)
+![3](https://user-images.githubusercontent.com/73559203/110150429-1ec83080-7d94-11eb-8e36-45a79d816132.PNG)
 
 
 ***
