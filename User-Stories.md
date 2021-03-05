@@ -88,12 +88,12 @@
 
 # Searching Cocktail-Q
  * As a logged in or logged out user, I want the ability to search for a specific Cocktail-Q.
-    * When I'm on the `/` page:
-         * I can search
-              * So 
+    * When I'm on any page:
+         * I can search using the NavBar. 
+              * So that I can find specific Cocktail-Qs.
 
 # Voting Cocktail-A
- * As a logged in or logged out user, I want to be able to search a Cocktail-Q.
+ * As a registered user, I want to be able to vote on a Cocktail-A.
     * When I'm on the `/Cocktail-Qs/:id` page:
-         * I can search
-              * So 
+         * I can upvote and downvote Cocktail-As.
+              * So that I can rate Cocktail-As.
