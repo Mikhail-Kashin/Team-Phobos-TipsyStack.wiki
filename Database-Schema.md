@@ -1,4 +1,4 @@
-![TipsyStackSchema](https://user-images.githubusercontent.com/75585372/110056576-1983cb00-7d2d-11eb-95fa-9c6102293d1b.PNG)
+![TipsySchema2](https://user-images.githubusercontent.com/73559203/110143069-afe6d980-7d8b-11eb-8283-7bca042dad5b.PNG)
 
 
 ***
@@ -13,8 +13,8 @@ Column Name | Data Type | Details
 username | string | not null, unique
 email | string | not null, unique
 password | string | not null
-created_at | datetime | not null
-updated_at | datetime | not null
+created_at | timestamp | not null
+updated_at | timestamp | not null
 
 ## `cocktailQs`
 Column Name | Data Type | Details
@@ -24,8 +24,8 @@ question | text | not null
 votes | int | 
 userId | int | not null, foreign key 
 *tagId | int | foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+created_at | timestamp | not null
+updated_at | timestamp| not null
 
 * `userId` references `users` table
 * *`tagId` references `tags` table
@@ -38,8 +38,8 @@ answer | text | not null
 votes | int | 
 userId | int | not null, foreign key
 cocktailQId | int | not null, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null 
+created_at | timestamp| not null
+updated_at | timestamp| not null 
 
 * `userId` references `users` table
 * cocktailQId references `cocktailQs` table
@@ -55,6 +55,8 @@ Column Name | Data Type | Details
 ------|-------|---------------------
 `id` | int | primary key, not null
 type | string | not null, unique
+created_at | timestamp| not null
+updated_at | timestamp| not null 
 
 ## `comments`
 Column Name | Data Type | Details
@@ -65,8 +67,8 @@ votes | int |
 userId | int | not null, foreign key
 cocktailQId | int | not null, foreign key
 cocktailAId | int | not null, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null 
+created_at | timestamp| not null
+updated_at | timestamp| not null 
 
 * `userId` references `users` table
 * `cocktailQId` references `cocktailQs` table
