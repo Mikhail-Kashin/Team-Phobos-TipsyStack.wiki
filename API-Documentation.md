@@ -4,7 +4,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ***
 ## Cocktail-As
 ***
-* A registered user may delete one of their own Cocktail-As, removing it from the list of visible Cocktial-As without causing a refresh or redirect.
+* A registered user may delete one of their own Cocktail-As, removing it from the list of visible Cocktail-As without causing a refresh or redirect.
    * `DELETE /api/Cocktail-A/:id`
 ***
 ## Votes
