@@ -6,6 +6,6 @@ Welcome to the Team-Phobos wiki!
 
 [Frontend-Routes](https://github.com/Mikhail-Kashin/Team-Phobos-TipsyStack/wiki/Frontend-Routes)
 
-[API Documentation]()
+[API Documentation](https://github.com/Mikhail-Kashin/Team-Phobos-TipsyStack/wiki/API-Documentation)
 
 [User Stories](https://github.com/Mikhail-Kashin/Team-Phobos-TipsyStack/wiki/User-Stories)
