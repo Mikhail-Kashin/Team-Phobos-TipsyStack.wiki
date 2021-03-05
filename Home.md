@@ -1,5 +1,5 @@
-Welcome to the Team-Phobos wiki!
-
+## Welcome to the TipsyStack wiki!
+***
 [MVP Feature List](https://github.com/Mikhail-Kashin/Team-Phobos-TipsyStack/wiki/MVP-Feature-List)
 
 [Database Schema](https://github.com/Mikhail-Kashin/Team-Phobos-TipsyStack/wiki/Database-Schema)
