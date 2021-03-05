@@ -17,12 +17,12 @@
     * When I enter invalid data on the log in form.
       * I would like to be informed of any invalid inputs and have the form repopulate my previous valid inputs (with the exception of my password).
            * So that I can reattempt the form validation process without having to re-enter valid data.
-    
+
 # Demo User
  * As a unregistered user, I want to be able to easily locate the demo button on the `/signup` and `/login` pages so I can be allowed to use the site without the need of having to to register or log in.
     * When I'm on the `/login` or `/signup` pages:
         * I can click on a Demo User button to log me in and allow me access as a registered user.
-             * So that I can demo the site's features and functionality without being hindered by additional registration requirements. 
+             * So that I can demo the site's features and functionality without being hindered by additional registration requirements.
 
 # Log Out
  * As a logged in user, I want an easily accessible logout button on the nav bar.
@@ -50,13 +50,13 @@
              * So that I can answer a Cocktail-Q.
   ### Updating Cocktail-Q
   * As a logged in user, I have the capability to edit my Cocktail-Q by clicking an Edit button paired with the Cocktail-Q and anywhere that Cocktail-Q is showcased.
-     * When I'm on the `/Cocktail-Q`, `/Cocktail-Q/:id`, or `/users/:id/Cocktail-Q `pages:
+     * When I'm on the `/Cocktail-Q` or `/Cocktail-Q/:id` pages:
         * I can press "Edit" to make lasting changes to Cocktail-Q that I have written.
              * So that I can trim, add-on as I desired in my Cocktail-Q and fixed any error if need be.
 
  ### Deleting Cocktail-Q
  * As a logged in user, I want to have the ability to delete my Cocktail-Q by clicking a Delete button associated with the Cocktail-Q anywhere that Cocktail-Q is displayed.
-    * When I'm on the `/Cocktail-Q`, `/Cocktail-Q/:id`, or `/users/:id/Cocktail-Q` pages:
+    * When I'm on the `/Cocktail-Q` or `/Cocktail-Q/:id` pages:
          * I can click "Delete" to permanently delete a Cocktail-Q I have posted.
               * So that when I realize I shouldn't have publicly said something or think it has lost its relevancy, I can easily remove it.
 
@@ -76,20 +76,20 @@
 
   ### Updating Cocktail-A
   * As a logged in user, I have the capability to edit my Cocktail-A by clicking an Edit button paired with the Cocktail-A and anywhere that Cocktail-A is showcased.
-     * When I'm on the  `/Cocktail-Q/:id`, or `/users/:id/Cocktail-A `pages:
+     * When I'm on the  `/Cocktail-Q/:id` page:
         * I can press "Edit" to make lasting changes to Cocktail-A that I have written.
              * So that I can trim, add-on as I desired in my Cocktail-A and fixed any error if need be.
 
  ### Deleting Cocktail-A
  * As a logged in user, I want to have the ability to delete my Cocktail-A by clicking a Delete button associated with the Cocktail-A anywhere that Cocktail-A is displayed.
-    * When I'm on the `/Cocktail-Q/:id`, or `/users/:id/Cocktail-A` pages:
+    * When I'm on the `/Cocktail-Q/:id` page:
          * I can click "Delete" to permanently delete a Cocktail-A I have posted.
               * So that when I realize I shouldn't have publicly said something or think it has lost its relevancy, I can easily remove it.
 
 # Searching Cocktail-Q
  * As a logged in or logged out user, I want the ability to search for a specific Cocktail-Q.
     * When I'm on any page:
-         * I can search using the NavBar. 
+         * I can search using the NavBar.
               * So that I can find specific Cocktail-Qs.
 
 # Voting Cocktail-A
