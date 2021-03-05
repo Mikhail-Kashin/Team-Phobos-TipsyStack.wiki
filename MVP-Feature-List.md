@@ -32,3 +32,7 @@
 
 ### Bonus 4: Drink pics in Answers
 
+### Bonus 5: Create a User page.
+
+### Bonus 6: Create a splash page.
+
