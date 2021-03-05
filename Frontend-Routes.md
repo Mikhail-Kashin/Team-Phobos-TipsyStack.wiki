@@ -17,6 +17,7 @@ This page displays a signup form.
 ## `/Cocktail-Qs`
 ***
 This page shows a selection of the most recent Cocktail-Qs.
+   * `GET /Cocktail-Qs`
    * `POST /Cocktail-Qs`
 ***
 ## `/Cocktail-Q/:id`
@@ -31,9 +32,5 @@ This page shows a specific Cocktail-Q and its associated Cocktail-As. It will al
   * `POST /Cocktail-Q/:id/Cocktail-A/:id/vote`
   * `DELETE Cocktail-Q/:id/Cocktail-A/:id/vote`
 ***
-## `/User/:id`
-***
-This page shows a specific registered users Cocktail-Qs and Cocktail-As. It will also display a navigation bar with logout and search features.
-  * `Get /User/:id'`
 
 
