@@ -1,4 +1,4 @@
-![3](https://user-images.githubusercontent.com/73559203/110150429-1ec83080-7d94-11eb-8e36-45a79d816132.PNG)
+![4](https://user-images.githubusercontent.com/73559203/110152566-c3e40880-7d96-11eb-8663-e8d3b21bd967.PNG)
 
 
 ***
@@ -12,7 +12,7 @@ Column Name | Data Type | Details
 `id` | int | primary key, not null
 username | string | not null, unique
 email | string | not null, unique
-hashpassword | string | not null
+hashedPassword | string | not null
 created_at | timestamp | not null
 updated_at | timestamp | not null
 
