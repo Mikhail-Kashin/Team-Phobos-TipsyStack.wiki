@@ -60,6 +60,7 @@
          * I can click "Delete" to permanently delete a Cocktail-Q I have posted.
               * So that when I realize I shouldn't have publicly said something or think it has lost its relevancy, I can easily remove it.
 
+
 # Cocktail-A
   ### Create Cocktail-A
  * As a logged in user, I want to be able to post new Cocktail-A to a specific Cocktail-Q.
@@ -84,3 +85,15 @@
     * When I'm on the `/Cocktail-Q/:id`, or `/users/:id/Cocktail-A` pages:
          * I can click "Delete" to permanently delete a Cocktail-A I have posted.
               * So that when I realize I shouldn't have publicly said something or think it has lost its relevancy, I can easily remove it.
+
+# Searching Cocktail-Q
+ * As a logged in or logged out user, I want the ability to search for a specific Cocktail-Q.
+    * When I'm on the `/` page:
+         * I can search
+              * So 
+
+# Voting Cocktail-A
+ * As a logged in or logged out user, I want to be able to search a Cocktail-Q.
+    * When I'm on the `/Cocktail-Qs/:id` page:
+         * I can search
+              * So 
