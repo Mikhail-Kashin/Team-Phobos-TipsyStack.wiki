@@ -5,14 +5,14 @@
 ### Log in page
 This page displays a log in form.
 
-   * `GET /users/login`
-   * `POST /users/login`
+   * `GET /user/login`
+   * `POST /user/login`
 ***
 ## `/signup`
 ***
 This page displays a signup form.
-   * `GET /signup`
-   * `POST /signup`
+   * `GET user/signup`
+   * `POST user/signup`
 ***
 ## `/Cocktail-Qs`
 ***
