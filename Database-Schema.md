@@ -10,7 +10,7 @@
 Column Name | Data Type | Details
 ------|-------|---------------------
 `id` | int | primary key, not null
-username | string | not null, unique
+userName | string | not null, unique
 email | string | not null, unique
 hashedPassword | string | not null
 created_at | timestamp | not null
