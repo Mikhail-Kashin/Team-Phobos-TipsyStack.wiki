@@ -1,6 +1,6 @@
 # User-facing routes
 
-## `/users`
+## `/user`
 ***
 ### Log in page
 This page displays a log in form.
