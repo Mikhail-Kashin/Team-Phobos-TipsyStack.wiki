@@ -22,12 +22,11 @@ Column Name | Data Type | Details
 `id` | int | primary key, not null
 question | text | not null
 userId | int | not null, foreign key 
-*tagId | int | foreign key
 created_at | timestamp | not null
 updated_at | timestamp| not null
 
 * `userId` references `users` table
-* *`tagId` references `tags` table
+
 
 ## `cocktailAs`
 Column Name | Data Type | Details
