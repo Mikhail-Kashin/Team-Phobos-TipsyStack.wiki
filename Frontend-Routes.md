@@ -14,23 +14,25 @@ This page displays a signup form.
    * `GET users/signup`
    * `POST users/signup`
 ***
-## `/Cocktail-Qs`
+## `/CocktailQs`
 ***
 This page shows a selection of the most recent Cocktail-Qs.
-   * `GET /Cocktail-Qs`
-   * `POST /Cocktail-Qs`
+   * `GET /CocktailQs`
+   * `GET /CocktailQs/new`
+   * `POST /CocktailQs/new`
 ***
-## `/Cocktail-Q/:id`
+## `/CocktailQ/:id`
 ***
 This page shows a specific Cocktail-Q and its associated Cocktail-As. It will also display a navigation bar with login and search features. On this page a registered user can create, update, delete and vote on Cocktail-As. A registered user can update and delete their own Cocktail-Qs. 
-  * `GET /Cocktail-Q/:id`
-  * `DELETE /Cocktail-Q/:id`
-  * `PUT /Cocktail-Q/:id`
-  * `POST /Cocktail-Q/:id/Cocktail-A`
-  * `DELETE /Cocktail-Q/:id/Cocktail-A/:id`
-  * `PUT /Cocktail-Q/:id/Cocktail-A/:id`
-  * `POST /Cocktail-Q/:id/Cocktail-A/:id/vote`
-  * `DELETE Cocktail-Q/:id/Cocktail-A/:id/vote`
+  * `GET /CocktailQs/:id`
+  * `GET /CocktailQs/:id/edit`
+  * `POST /CocktailQs/:id/edit`
+  * `POST /CocktailQs/:id/delete`
+  * `GET /CocktailQs/:id/CocktailAs`
+  * `POST /CocktailQs/:id/CocktailAs`
+  * `GET /CocktailQs/:id/CocktailAs/:id`
+  * `POST /CocktailQs/:id/CocktailAs/:id`
+  * `POST /CocktailQs/:id/CocktailAs/:id/delete`
 ***
 
 
