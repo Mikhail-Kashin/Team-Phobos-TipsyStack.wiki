@@ -13,8 +13,8 @@ Column Name | Data Type | Details
 userName | string | not null, unique
 email | string | not null, unique
 hashedPassword | string | not null
-created_at | timestamp | not null
-updated_at | timestamp | not null
+createdAt | timestamp | not null
+updatedAt | timestamp | not null
 
 ## `cocktailQs`
 Column Name | Data Type | Details
@@ -22,8 +22,8 @@ Column Name | Data Type | Details
 `id` | int | primary key, not null
 question | text | not null
 userId | int | not null, foreign key 
-created_at | timestamp | not null
-updated_at | timestamp| not null
+createdAt | timestamp | not null
+updatedAt | timestamp| not null
 
 * `userId` references `users` table
 
@@ -35,8 +35,8 @@ id | int | primary key, not null
 answer | text | not null
 userId | int | not null, foreign key
 cocktailQId | int | not null, foreign key
-created_at | timestamp| not null
-updated_at | timestamp| not null 
+createdAt | timestamp| not null
+updatedAt | timestamp| not null 
 
 * `userId` references `users` table
 * cocktailQId references `cocktailQs` table
@@ -48,8 +48,8 @@ Column Name | Data Type | Details
 voteDirection | boolean | not null
 userId | int | not null, foreign key
 cocktailAId | int | not null, foreign key
-created_at | timestamp| not null
-updated_at | timestamp| not null 
+createdAt | timestamp| not null
+updatedAt | timestamp| not null 
 
 * `userId` references `users` table
 * `cocktailAId` references `cocktailAs` table
@@ -63,8 +63,8 @@ Column Name | Data Type | Details
 ------|-------|---------------------
 `id` | int | primary key, not null
 type | string | not null, unique
-created_at | timestamp| not null
-updated_at | timestamp| not null 
+createdAt | timestamp| not null
+updatedAt | timestamp| not null 
 
 ## `tags`
 Column Name | Data Type | Details
@@ -72,8 +72,8 @@ Column Name | Data Type | Details
 `id` | int | primary key, not null
 tagTypesId| int | not null, foreign key
 cocktailQId | int | not null, foreign key
-created_at | timestamp| not null
-updated_at | timestamp| not null 
+createdAt | timestamp| not null
+updatedAt | timestamp| not null 
 
 * `tagTypesId` references `tagTypes` table
 * `cocktailQId` references `cocktailQs` table
@@ -86,8 +86,8 @@ comment | text | not null
 userId | int | not null, foreign key
 cocktailQId | int | not null, foreign key
 cocktailAId | int | not null, foreign key
-created_at | timestamp| not null
-updated_at | timestamp| not null 
+createdAt | timestamp| not null
+updatedAt | timestamp| not null 
 
 * `userId` references `users` table
 * `cocktailQId` references `cocktailQs` table
