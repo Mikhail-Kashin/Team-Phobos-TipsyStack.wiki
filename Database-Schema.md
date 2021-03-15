@@ -54,44 +54,7 @@ updatedAt | timestamp| not null
 * `userId` references `users` table
 * `cocktailAId` references `cocktailAs` table
 
-***
 
-# Bonus Feature Tables
-
-## `tagTypes`
-Column Name | Data Type | Details
-------|-------|---------------------
-`id` | int | primary key, not null
-type | string | not null, unique
-createdAt | timestamp| not null
-updatedAt | timestamp| not null 
-
-## `tags`
-Column Name | Data Type | Details
-------|-------|---------------------
-`id` | int | primary key, not null
-tagTypesId| int | not null, foreign key
-cocktailQId | int | not null, foreign key
-createdAt | timestamp| not null
-updatedAt | timestamp| not null 
-
-* `tagTypesId` references `tagTypes` table
-* `cocktailQId` references `cocktailQs` table
-
-## `comments`
-Column Name | Data Type | Details
-------|-------|---------------------
-id | int | primary key, not null
-comment | text | not null
-userId | int | not null, foreign key
-cocktailQId | int | not null, foreign key
-cocktailAId | int | not null, foreign key
-createdAt | timestamp| not null
-updatedAt | timestamp| not null 
-
-* `userId` references `users` table
-* `cocktailQId` references `cocktailQs` table
-* `cocktailAId` references `cocktailAs` table
 
 
 
